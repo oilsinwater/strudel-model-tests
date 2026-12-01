@@ -1,0 +1,115 @@
+{
+  "hash": "43975b9c",
+  "configHash": "bd923ab0",
+  "lockfileHash": "65b686a9",
+  "browserHash": "c04ee964",
+  "optimized": {
+    "react/jsx-dev-runtime": {
+      "src": "../../node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "fb7d267b",
+      "needsInterop": true
+    },
+    "react": {
+      "src": "../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "4a44d407",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "74a1d123",
+      "needsInterop": true
+    },
+    "@mui/material": {
+      "src": "../../node_modules/@mui/material/index.js",
+      "file": "@mui_material.js",
+      "fileHash": "c8444afe",
+      "needsInterop": false
+    },
+    "@mui/icons-material/TableView": {
+      "src": "../../node_modules/@mui/icons-material/TableView.js",
+      "file": "@mui_icons-material_TableView.js",
+      "fileHash": "748ef364",
+      "needsInterop": true
+    },
+    "@mui/icons-material/GridView": {
+      "src": "../../node_modules/@mui/icons-material/GridView.js",
+      "file": "@mui_icons-material_GridView.js",
+      "fileHash": "4a3ff4eb",
+      "needsInterop": true
+    },
+    "@mui/icons-material/CompareArrows": {
+      "src": "../../node_modules/@mui/icons-material/CompareArrows.js",
+      "file": "@mui_icons-material_CompareArrows.js",
+      "fileHash": "a218a3bc",
+      "needsInterop": true
+    },
+    "@mui/icons-material/FilterList": {
+      "src": "../../node_modules/@mui/icons-material/FilterList.js",
+      "file": "@mui_icons-material_FilterList.js",
+      "fileHash": "f6d514bd",
+      "needsInterop": true
+    },
+    "@mui/icons-material/Close": {
+      "src": "../../node_modules/@mui/icons-material/Close.js",
+      "file": "@mui_icons-material_Close.js",
+      "fileHash": "d5ed7aa7",
+      "needsInterop": true
+    },
+    "@mui/icons-material/Science": {
+      "src": "../../node_modules/@mui/icons-material/Science.js",
+      "file": "@mui_icons-material_Science.js",
+      "fileHash": "ee54d34b",
+      "needsInterop": true
+    },
+    "@mui/icons-material/Timeline": {
+      "src": "../../node_modules/@mui/icons-material/Timeline.js",
+      "file": "@mui_icons-material_Timeline.js",
+      "fileHash": "824ef774",
+      "needsInterop": true
+    },
+    "@mui/icons-material/Thermostat": {
+      "src": "../../node_modules/@mui/icons-material/Thermostat.js",
+      "file": "@mui_icons-material_Thermostat.js",
+      "fileHash": "a9407d91",
+      "needsInterop": true
+    },
+    "@mui/icons-material/Scale": {
+      "src": "../../node_modules/@mui/icons-material/Scale.js",
+      "file": "@mui_icons-material_Scale.js",
+      "fileHash": "b294998a",
+      "needsInterop": true
+    },
+    "@mui/x-data-grid": {
+      "src": "../../node_modules/@mui/x-data-grid/index.js",
+      "file": "@mui_x-data-grid.js",
+      "fileHash": "5d46882c",
+      "needsInterop": false
+    },
+    "@mui/icons-material/Info": {
+      "src": "../../node_modules/@mui/icons-material/Info.js",
+      "file": "@mui_icons-material_Info.js",
+      "fileHash": "2e83d42f",
+      "needsInterop": true
+    }
+  },
+  "chunks": {
+    "chunk-IEGRYMPC": {
+      "file": "chunk-IEGRYMPC.js"
+    },
+    "chunk-YUNTBJI6": {
+      "file": "chunk-YUNTBJI6.js"
+    },
+    "chunk-X3OCP4IA": {
+      "file": "chunk-X3OCP4IA.js"
+    },
+    "chunk-LC4MQHBA": {
+      "file": "chunk-LC4MQHBA.js"
+    },
+    "chunk-45FXRYJS": {
+      "file": "chunk-45FXRYJS.js"
+    }
+  }
+}
